@@ -1,0 +1,39 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+    <RestorePackagesWithLockFile>false</RestorePackagesWithLockFile>
+    <RestoreLockedMode Condition="'$(ContinuousIntegrationBuild)' == 'true'">false</RestoreLockedMode>
+    <CentralPackageFloatingVersionsEnabled>true</CentralPackageFloatingVersionsEnabled>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- MORYX Framework -->
+    <PackageVersion Include="Moryx.AspNetCore" Version="$(MoryxVersion)" />
+    <PackageVersion Include="Moryx.Runtime.Kernel" Version="$(MoryxVersion)" />
+    <PackageVersion Include="Moryx.Runtime.Endpoints" Version="$(MoryxVersion)" />
+    <PackageVersion Include="Moryx.CommandCenter.Web" Version="$(MoryxVersion)" />
+    <PackageVersion Include="Moryx.Launcher" Version="$(MoryxVersion)" />
+    <PackageVersion Include="Moryx.Identity" Version="$(MoryxVersion)" />
+    <PackageVersion Include="Moryx.Identity.AccessManagement" Version="$(MoryxVersion)" />
+    
+    <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="$(DotnetVersion)" />
+    <PackageVersion Include="Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore" Version="$(DotnetVersion)" />
+    <PackageVersion Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="$(DotnetVersion)" />
+    <PackageVersion Include="Microsoft.AspNetCore.Identity.UI" Version="$(DotnetVersion)" />
+    <PackageVersion Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation" Version="$(DotnetVersion)" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Tools" Version="$(DotnetVersion)" />
+    <PackageVersion Include="Microsoft.AspNetCore.Authorization" Version="$(DotnetVersion)" />
+    <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="$(DotnetVersion)" />
+    <PackageVersion Include="AutoMapper" Version="12.0.1" />
+    <PackageVersion Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.1" />
+    <PackageVersion Include="CommandLineParser" Version="2.9.1" />
+    <PackageVersion Include="System.IdentityModel.Tokens.Jwt" Version="8.15.0" />
+    <PackageVersion Include="Microsoft.Identity.Web" Version="2.19.0" />
+    <PackageVersion Include="Microsoft.Identity.Web.DownstreamApi" Version="2.19.1" />
+    <PackageVersion Include="Microsoft.Identity.Web.UI" Version="2.19.0" />
+
+    <PackageVersion Include="Swashbuckle.AspNetCore" Version="7.2.0" />
+    <PackageVersion Include="NLog.Web.AspNetCore" Version="5.*" />
+    <PackageVersion Include="NLog" Version="5.*" />
+  </ItemGroup>
+</Project>

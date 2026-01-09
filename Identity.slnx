@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".build/moryx-logo.png" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="localhost.conf" />
+    <File Path="localhost.crt" />
+    <File Path="localhost.key" />
+    <File Path="localhost.pfx" />
+    <File Path="NuGet.Config" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="../MORYX-Framework/src/Moryx.Identity.AccessManagement/Moryx.Identity.AccessManagement.csproj" />
+  <Project Path="../MORYX-Framework/src/Moryx.Launcher/Moryx.Launcher.csproj" />
+  <Project Path="src/Moryx.Identity.IdentityServer/Moryx.Identity.IdentityServer.csproj" />
+  <Project Path="src/StartProject.Asp/StartProject.Asp.csproj" />
+</Solution>

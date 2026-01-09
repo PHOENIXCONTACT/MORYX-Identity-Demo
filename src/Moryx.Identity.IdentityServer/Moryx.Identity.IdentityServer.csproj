@@ -1,0 +1,49 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <UserSecretsId>aspnet-Moryx.Identity.IdentityServer-2AA28215-D973-4A8C-B355-E6F038E46AB1</UserSecretsId>
+    <CopyRefAssembliesToPublishDirectory>false</CopyRefAssembliesToPublishDirectory>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- Metadata -->
+    <Description>Demo Identity Server for the MORYX Access Management system. Provides an example Access Management server (Moryx.Identity.IdentityServer) for local development (identity.dev.localhost:5001)</Description>
+    <Company>Phoenix Contact</Company>
+    <Product>Moryx.Identity.IdentityServer</Product>
+    <Authors>Phoenix Contact</Authors>
+    <PackageTags>moryx;identity;accessmanagement;identityserver;iam;demo</PackageTags>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <Copyright>Copyright (c) Phoenix Contact. Licensed under the Apache License, Version 2.0.</Copyright>
+    <AssemblyTrademark>MORYX is a trademark of Phoenix Contact.</AssemblyTrademark>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- MORYX Framework -->
+    <PackageReference Include="Moryx.Launcher" />
+    <PackageReference Include="Moryx.Runtime.Kernel" />
+    <PackageReference Include="Moryx.Identity.AccessManagement" />
+
+    <!-- Asp.Net Core -->
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+    <PackageReference Include="Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.UI" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation">
+      <TreatAsUsed>true</TreatAsUsed>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools">
+      <TreatAsUsed>true</TreatAsUsed>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Identity.Web">
+      <TreatAsUsed>true</TreatAsUsed>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Identity.Web.DownstreamApi" />
+    <PackageReference Include="Microsoft.Identity.Web.UI" />
+
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" />
+
+    <PackageReference Include="Swashbuckle.AspNetCore" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt">
+      <TreatAsUsed>true</TreatAsUsed>
+    </PackageReference>
+  </ItemGroup>
+</Project>

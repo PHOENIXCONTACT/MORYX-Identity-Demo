@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    
+    <!-- Metadata -->
+    <Description>Sample StartProject.Asp integration for the MORYX Access Management system.</Description>
+    <Company>Phoenix Contact</Company>
+    <Product>-</Product>
+    <Authors>Phoenix Contact</Authors>
+    <PackageTags>moryx;identity;accessmanagement;identityserver;iam;demo</PackageTags>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <Copyright>Copyright (c) Phoenix Contact. Licensed under the Apache License, Version 2.0.</Copyright>
+    <AssemblyTrademark>MORYX is a trademark of Phoenix Contact.</AssemblyTrademark>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<!-- MORYX Core dependencies -->
+		<PackageReference Include="Moryx.AspNetCore" />
+		<PackageReference Include="Moryx.CommandCenter.Web" />
+		<PackageReference Include="Moryx.Runtime.Endpoints">
+		  <TreatAsUsed>true</TreatAsUsed>
+		</PackageReference>
+		<PackageReference Include="Moryx.Runtime.Kernel" />
+		<PackageReference Include="Moryx.Launcher" />
+		<PackageReference Include="Moryx.Identity">
+		  <TreatAsUsed>true</TreatAsUsed>
+		</PackageReference>
+		<!-- Other 3rd Party Dependencies -->
+		<PackageReference Include="Swashbuckle.AspNetCore" />
+		<!-- Logging -->
+		<PackageReference Include="NLog.Web.AspNetCore" />
+		<PackageReference Include="NLog" />
+	</ItemGroup>
+</Project>
